@@ -39,3 +39,14 @@ Dengan binary search, kita mengeliminasi setengah kata yang tersisa sampai tersi
 <img width="506" alt="Screenshot_2024-03-06_224216" src="https://github.com/aisyanajwa/asd/assets/162336746/af8334e9-2898-43cb-bfb2-50a815f07140">
 
 Secara umum, untuk elemen sejumlah n, binary search akan membutuhkan log2n tahapan untuk kondisi terburuknya, sedangkan kalau menggunakan simple search akan menggunakan n tahapan
+
+## Logaritma
+* logaritma adalah kebalikan eksponensial
+* untuk list dengan 8 elemen, simple search harus melakukan pengecekan paling banyak sebanyak 8 kali
+* untuk list dengan 8 elemen, binary search bisa menggunakan log n elemen untuk worst case nya, log 8= 3. Jadi hanya perlu paling banyak 3 kali pengecekan
+
+## Implementasi binary search dengan python
+* menampung nilai dalam list, posisi pertama adalah index 0, posisi kedua adalah index 1, posisi ketiga adalah index 2, dan seterusnya
+* posisi paling depan adalah low dan paling belakang adalah high
+
+contoh implementasi:
