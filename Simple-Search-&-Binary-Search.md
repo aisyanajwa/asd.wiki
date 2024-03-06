@@ -1,5 +1,4 @@
-# Simple Search & Binary Search
-## Pengenalan binary search & simple search
+# Pengenalan binary search & simple search
 Binary Search
 -kasusnya seperti kamus, misalnya ketika mencari huruf K dalam kamus, kita langsung membuka ke tengah
 -search problem, binary search adalah suatu algoritma, inputannya adalah suatu list yang terdiri dari sejumlah elemen yang terurut, kata kata yang terurut secara alfabetik
@@ -7,17 +6,17 @@ Binary Search
 
 Sedangkan Simple Search akan mencari kata dalam kamus satu persatu 
 
-## Studi kasus: menebak angka
+# Studi kasus: menebak angka
 -pikirkan suatu angka dari 1-100
 -coba menebak angka yang saya pikirkan dengan jumlah tebakan sesedikit mungkin
 -setiap tebakan, saya akan memberi tau anda apakah tebakannya terlalu kecil, terlalu tinggi, atau benar
 
-### Cara untuk mencari dengan Simple Search
+## Cara untuk mencari dengan Simple Search
 -menebak angka satu persatu urut hingga angka yang dicari ditemukan
 -untuk setiap tebakan hanya mengeliminasi satu angka
 -jika angkanya adalah 99, butuh 99 tebakan
 
-### Cara untuk mencari dengan Binary Search
+## Cara untuk mencari dengan Binary Search
 -Mulai dari 50
 Terlalu kecil, tetapi 50 angka sudah tereliminasi
 -Tebakan selanjutnya: 75
