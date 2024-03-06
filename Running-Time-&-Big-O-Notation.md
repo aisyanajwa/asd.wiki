@@ -1,4 +1,4 @@
-## Mengenal running time
+## Mengenal Running Time
 * Kita selalu dihadapkan pada kebutuhan untuk memilih algoritma yang paling efisien dimana kita selalu berusaha untuk melakukan optimasi.
 * Simple search: jumlah tebakan maksimumnya akan sama dengan jumlah elemen yang terdapat dalam list tersebut, sering disebut linear time.
 * Binary search: menerapkan logaritmik time atau log time.
@@ -9,7 +9,7 @@
 * Notasi khusus yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma.
 * dalam kehidupan sehari-hari, kita akan banyak menggunakan algoritma yang didorong oleh orang lain. Ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya.
 
-## Growth rate pada running time dari algoritma
+## Growth Rate pada Running Time dari Algoritma
 ### Contoh kasus
 * Bob diminta menuliskan sebuah algoritma untuk nasa yang akan dijalankan sewaktu melakukan pendaratan roket di bulan untuk membantu proses perhitungan terkait lokasi pendaratan
 * Bjob hanya memiliki waktu 10 detik saja
