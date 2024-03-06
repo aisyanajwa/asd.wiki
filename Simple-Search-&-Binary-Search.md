@@ -1,5 +1,3 @@
-
-<img width="414" alt="Screenshot_2024-03-07_020533" src="https://github.com/aisyanajwa/asd/assets/162336746/d655afd6-9f3c-4f26-b95a-5ac02c03be1a">
 ## Pengenalan binary search & simple search
 Binary Search
 * kasusnya seperti kamus, misalnya ketika mencari huruf K dalam kamus, kita langsung membuka ke tengah
