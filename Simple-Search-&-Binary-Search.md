@@ -1,27 +1,39 @@
-# Pengenalan binary search & simple search
+## Pengenalan binary search & simple search
 Binary Search
--kasusnya seperti kamus, misalnya ketika mencari huruf K dalam kamus, kita langsung membuka ke tengah
--search problem, binary search adalah suatu algoritma, inputannya adalah suatu list yang terdiri dari sejumlah elemen yang terurut, kata kata yang terurut secara alfabetik
-- ketika elemen yang dicari ada di list, binary search akan mengembalikan posisi dari kata tadi. Kalau tidak ditemukan, maka binary search akan mengembalikan nilai null atau nilai kosong
+* kasusnya seperti kamus, misalnya ketika mencari huruf K dalam kamus, kita langsung membuka ke tengah
+* search problem, binary search adalah suatu algoritma, inputannya adalah suatu list yang terdiri dari sejumlah elemen yang terurut, kata kata yang terurut secara alfabetik
+* ketika elemen yang dicari ada di list, binary search akan mengembalikan posisi dari kata tadi. Kalau tidak ditemukan, maka binary search akan mengembalikan nilai null atau nilai kosong
 
 Sedangkan Simple Search akan mencari kata dalam kamus satu persatu 
 
-# Studi kasus: menebak angka
--pikirkan suatu angka dari 1-100
--coba menebak angka yang saya pikirkan dengan jumlah tebakan sesedikit mungkin
--setiap tebakan, saya akan memberi tau anda apakah tebakannya terlalu kecil, terlalu tinggi, atau benar
+## Studi kasus: menebak angka
+* pikirkan suatu angka dari 1-100
+* coba menebak angka yang saya pikirkan dengan jumlah tebakan sesedikit mungkin
+* setiap tebakan, saya akan memberi tau anda apakah tebakannya terlalu kecil, terlalu tinggi, atau benar
 
 ## Cara untuk mencari dengan Simple Search
--menebak angka satu persatu urut hingga angka yang dicari ditemukan
--untuk setiap tebakan hanya mengeliminasi satu angka
--jika angkanya adalah 99, butuh 99 tebakan
+* menebak angka satu persatu urut hingga angka yang dicari ditemukan
+* untuk setiap tebakan hanya mengeliminasi satu angka
+* jika angkanya adalah 99, butuh 99 tebakan
 
 ## Cara untuk mencari dengan Binary Search
--Mulai dari 50
-Terlalu kecil, tetapi 50 angka sudah tereliminasi
--Tebakan selanjutnya: 75
-Terlalu tinggi, tetapi berhasil mengeliminasi setengah dari sisa angkanya
--Selanjutnya: 63 (nilai tengah antara 50 dan 75)
-Terlalu tinggi
--Selanjutnya: 57 
-Benar!
+* Mulai dari 50
+* Terlalu kecil, tetapi 50 angka sudah tereliminasi
+* Tebakan selanjutnya: 75
+* Terlalu tinggi, tetapi berhasil mengeliminasi setengah dari sisa angkanya
+* Selanjutnya: 63 (nilai tengah antara 50 dan 75)
+* Terlalu tinggi
+* Selanjutnya: 57 
+* Benar!
+* Dengan menggunakan Binary Search kita selalu menebak angka di posisi tengah, dan selalu mengeliminasi setengah dari angka yang tersisa setiap kali melakukan tebakan
+
+## Performa dari binary search vs simple search
+
+Binary search
+* menebak angka di posisi tengah, dan selalu mengeliminasi setengah dari angka yang tersisa setiap kali melakukan tebakan
+* jika ada 100 item, jumlah tebakan maksimum atau tebakan terburuk yang bisa dilakukan adalah 7 tebakan  
+* misalnya mencari kata dalam kamus yang memiliki 240.000 kata, berapa tebakan terburuk yang bisa dilakukan?
+
+jika menggunakan Simple search, jumlah tahapan terbanyak yang bisa dilakukan adalah 240.000 tahapan
+Dengan binary search, kita mengeliminasi setengah kata yang tersisa sampai tersisa satu kata. Jumlah tahapan terburuknya adalah 18
+Secara umum, untuk elemen sejumlah n, binary search akan membutuhkan log2n tahapan untuk kondisi terburuknya, sedangkan kalau menggunakan simple search akan menggunakan n tahapan
