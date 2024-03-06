@@ -36,4 +36,6 @@ Binary search
 
 jika menggunakan Simple search, jumlah tahapan terbanyak yang bisa dilakukan adalah 240.000 tahapan
 Dengan binary search, kita mengeliminasi setengah kata yang tersisa sampai tersisa satu kata. Jumlah tahapan terburuknya adalah 18
+<img width="506" alt="Screenshot_2024-03-06_224216" src="https://github.com/aisyanajwa/asd/assets/162336746/af8334e9-2898-43cb-bfb2-50a815f07140">
+
 Secara umum, untuk elemen sejumlah n, binary search akan membutuhkan log2n tahapan untuk kondisi terburuknya, sedangkan kalau menggunakan simple search akan menggunakan n tahapan
