@@ -1,12 +1,11 @@
-# Mengenal running time
-## Running Time
-* Kita selalu dihadapkan pada kebutuhan untuk memilih algoritma yang paling efisien dimana kita selalu berusaha untuk melakukan optimasi
-* Simple search: jumlah tebakan maksimumnya akan sama dengan jumlah elemen yang terdapat dalam list tersebut, sering disebut linear time
-* Binary search: menerapkan logaritmik time atau log time
+## Mengenal running time
+* Kita selalu dihadapkan pada kebutuhan untuk memilih algoritma yang paling efisien dimana kita selalu berusaha untuk melakukan optimasi.
+* Simple search: jumlah tebakan maksimumnya akan sama dengan jumlah elemen yang terdapat dalam list tersebut, sering disebut linear time.
+* Binary search: menerapkan logaritmik time atau log time.
 
-# Mengenal Big O Notation
-* Notasi khusus yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma
-* dalam kehidupan sehari-hari, kita akan banyak menggunakan algoritma yang didorong oleh orang lain. Ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya
+## Mengenal Big O Notation
+* Notasi khusus yang bisa kita gunakan untuk mendeskripsikan seberapa cepat suatu algoritma.
+* dalam kehidupan sehari-hari, kita akan banyak menggunakan algoritma yang didorong oleh orang lain. Ada baiknya bagi kita untuk bisa mengidentifikasi atau membandingkan antara algoritma yang satu dengan algoritma lainnya.
 
 ## Growth rate pada running time dari algoritma
 ### Contoh kasus
@@ -38,7 +37,7 @@
 * simple search dinotasikan sebagai O(n)
 * big o notation adalah worst case scenario, skenario terburuk. Meskipun kita menemukannya dengan cepat (best case scenario), notasinya tetap sama.
 
-* Mengenal 5 Big O Notation yang umum ditemui
+## Mengenal 5 Big O Notation yang umum ditemui
 Daftar dari big O notation yang umum untuk ditemui, dari yang paling cepat ke paling lambat:
 
 * O(log n), juga dikenal sebagai log time. Contohnya binary search
