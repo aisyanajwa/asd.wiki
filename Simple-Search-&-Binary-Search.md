@@ -1,3 +1,5 @@
+
+<img width="414" alt="Screenshot_2024-03-07_020533" src="https://github.com/aisyanajwa/asd/assets/162336746/d655afd6-9f3c-4f26-b95a-5ac02c03be1a">
 ## Pengenalan binary search & simple search
 Binary Search
 * kasusnya seperti kamus, misalnya ketika mencari huruf K dalam kamus, kita langsung membuka ke tengah
@@ -42,11 +44,16 @@ Secara umum, untuk elemen sejumlah n, binary search akan membutuhkan log2n tahap
 
 ## Logaritma
 * logaritma adalah kebalikan eksponensial
+<img width="161" alt="Screenshot_2024-03-07_015646" src="https://github.com/aisyanajwa/asd/assets/162336746/cb434156-5d20-4164-800b-9730c87f85f4">
+
 * untuk list dengan 8 elemen, simple search harus melakukan pengecekan paling banyak sebanyak 8 kali
 * untuk list dengan 8 elemen, binary search bisa menggunakan log n elemen untuk worst case nya, log 8= 3. Jadi hanya perlu paling banyak 3 kali pengecekan
 
 ## Implementasi binary search dengan python
 * menampung nilai dalam list, posisi pertama adalah index 0, posisi kedua adalah index 1, posisi ketiga adalah index 2, dan seterusnya
 * posisi paling depan adalah low dan paling belakang adalah high
+<img width="157" alt="Screenshot_2024-03-07_015917" src="https://github.com/aisyanajwa/asd/assets/162336746/82a27697-b569-4955-8f3b-247c6de340d9">
+
 
 contoh implementasi:
+<img width="414" alt="Screenshot_2024-03-07_020533" src="https://github.com/aisyanajwa/asd/assets/162336746/46802b3b-9575-44fa-851b-5ee51ee203c0">
