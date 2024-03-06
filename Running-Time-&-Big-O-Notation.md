@@ -26,8 +26,10 @@
 * Oleh karenanya tidaklah cukup untuk hanya mengetahui berapa lama suatu algoritma akan berjalan. Kita butuh untuk mencari tahu bagaimana running time nya akan meningkat seiring dengan peningkatan ukurannya
 
 ## Penerapan Big O Notation
-* memberi tahu seberapa cepat suatu algoritma
-* contoh nya list dengan elemen sejumlah n, simple search perlu mengecek setiap elemennya, akan membutuhkan sejumlah n operasi, sehingga penulisan big o notationnya adalah O(n)
+* Memberi tahu seberapa cepat suatu algoritma
+* Contoh nya list dengan elemen sejumlah n, simple search perlu mengecek setiap elemennya, akan membutuhkan sejumlah n operasi, sehingga penulisan big o notationnya adalah O(n)
+<img width="272" alt="Screenshot_2024-03-07_001752" src="https://github.com/aisyanajwa/asd/assets/162336746/5eef0335-1808-4e88-8fe9-e1da11f80904">
+
 * Big O Notation tidak mengekspresikan kecepatan suatu algoritma dalam satuan sekon atau detik. Big o notation memungkinkan kita untuk membandingkan jumlah operasi dimana. Memberitau bagaimana suatu algoritma berkembang, atau growth rate dari suatu algoritma 
 * Binary Search running time big o notation is O(log n)
 * Memberi tahu berapa operasi algoritma yang akan dibuat
